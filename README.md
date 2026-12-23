@@ -13,3 +13,5 @@ A bilingual, dependency-free static landing page for an animated project in prod
 ## Media
 
 The current 2D visual direction uses illustration concepts based on the 30-second 2D concept trailer, plus selected trailer frames. The MP4 preserves its original soundtrack and is not the pilot. Only optimized public derivatives are in this repository. Do not copy the full creative archive, original models, working scripts, internal notes, private links or credentials here. Video uses `preload="none"` and never autoplays. New illustration variants were prepared from the 2D reference; the original artwork and old site remain unchanged.
+
+The gallery includes wide concept reinterpretations inspired by the 2D trailer. The four future-adventure cards are development concepts, not final episode footage or release announcements. All wide scene previews retain the complete 16:9 composition; captions must not obscure the art.
